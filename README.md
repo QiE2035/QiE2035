@@ -10,17 +10,6 @@ Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 Windows / Android
 
 ---
 
-## 🔭 正在做
-
-- [`uv-prune`](https://github.com/QiE2035/uv-prune) — 按硬链接引用数清理 uv 缓存，发布到 PyPI 与 GitHub Releases
-- [`sqlite-basename`](https://github.com/QiE2035/sqlite-basename) — SQLite 加载型扩展 `basename()`，约 111 KB、零外部依赖
-- [`cargo-gc`](https://github.com/QiE2035/cargo-gc) — 清理 cargo 构建缓存（进行中）
-- [`ScoopQiE2035`](https://github.com/QiE2035/ScoopQiE2035) — 自用 Scoop bucket
-- 上游贡献：[`sqlite3_ext`](https://github.com/CGamesPlay/sqlite3_ext) Windows 构建修复已合并
-- 上游贡献：[`Polymerium`](https://github.com/d3ara1n/Polymerium) / [`monbooru`](https://github.com/monbooru/monbooru)
-
----
-
 ## 🧰 技术栈
 
 <div align="center">
@@ -44,7 +33,3 @@ Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 Windows / Android
 </picture>
 
 </div>
-
----
-
-📬 `qie2035@qq.com` · GitHub Issues / Discussion
