@@ -2,7 +2,7 @@
 
 ### 👋 Hi, I'm 企鹅2035
 
-Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 Windows / Android
+Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 CachyOS / Android
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=QiE2035.QiE2035)
 
@@ -18,7 +18,7 @@ Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 Windows / Android
 
 </div>
 
-> 大部分时间在 Windows；WSL 里装着 Alpine 跑 Docker；路由器刷了 ImmortalWrt；Android 上折腾 Zygisk / LSPosed / ReSukiSU。
+> 大部分时间在 CahcyOS；路由器刷了 ImmortalWrt；Android 上折腾 Zygisk / LSPosed / ReSukiSU。
 
 ---
 
