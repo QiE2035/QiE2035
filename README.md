@@ -18,7 +18,7 @@ Rust 工具链爱好者 · 偶尔折腾逆向 · 常驻 CachyOS / Android
 
 </div>
 
-> 大部分时间在 CahcyOS；路由器刷了 ImmortalWrt；Android 上折腾 Zygisk / LSPosed / ReSukiSU。
+> 大部分时间在 CahcyOS；路由器刷了 ImmortalWrt；Android 上折腾 Zygisk / LSPosed / BakaSU。
 
 ---
 
